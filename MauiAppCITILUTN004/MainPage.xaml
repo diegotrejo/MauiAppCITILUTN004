@@ -45,6 +45,14 @@
                 HeightRequest="500"
                 WidthRequest="500" />
 
+            <toolkit:MediaElement 
+                x:Name="reproductor"
+                Source="https://www.pexels.com/es-es/download/video/992682"
+                ShouldShowPlaybackControls="True"
+                HeightRequest="300" />
+            
+
+
         </VerticalStackLayout>
     </ScrollView>
 
