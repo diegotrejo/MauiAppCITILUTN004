@@ -1,8 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:drawable="clr-namespace:MauiAppCITILUTN004"
              xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
              x:Class="MauiAppCITILUTN004.MainPage">
+
+    <ContentPage.Resources>
+        <drawable:MiDibujo x:Key="dibujo1" />
+    </ContentPage.Resources>
 
     <ScrollView>
         <VerticalStackLayout
@@ -33,6 +38,12 @@
                 HorizontalOptions="Fill" />
 
             <Button x:Name="cmdPopup" Text="Mostrar PopUp" Clicked="cmdPopup_Clicked" />
+
+            <GraphicsView 
+                x:Name="dibujoABC" 
+                Drawable="{StaticResource dibujo1}"
+                HeightRequest="500"
+                WidthRequest="500" />
 
         </VerticalStackLayout>
     </ScrollView>
