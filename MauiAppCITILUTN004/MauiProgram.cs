@@ -11,8 +11,10 @@ namespace MauiAppCITILUTN004
             builder
                 .UseMauiApp<App>()
                 // Initialize the .NET MAUI Community Toolkit by adding the below line of code
-                .UseMauiCommunityToolkit( 
-                    //options => options.SetShouldEnableSnackbarOnWindows(true)
+                .UseMauiCommunityToolkit(
+#if WINDOWS
+                options => options.SetShouldEnableSnackbarOnWindows(true)
+#endif
                 )
                 .ConfigureFonts(fonts =>
                 {
